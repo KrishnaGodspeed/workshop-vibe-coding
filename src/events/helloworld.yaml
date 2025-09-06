@@ -1,0 +1,19 @@
+http.post./helloworld:
+  fn: helloworld
+  authn: false
+  body:
+    content:
+      application/json:
+        schema:
+          type: object
+          properties:
+            name:
+              type: string
+            question:
+              type: string
+  responses:
+    200:
+      content:
+        application/json:
+          schema:
+            type: string
